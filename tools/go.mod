@@ -12,7 +12,7 @@ require (
 	github.com/nirantarasi/wasq v0.25.0
 	github.com/nirantarasi/wasq/x v0.0.0-20220131170841-349f4c50fb1d
 	github.com/prometheus/client_golang v1.25.0
-	github.com/redis/go-redis/v9 v9.23.0
+	github.com/redis/go-redis/v9 v9.24.0
 	github.com/spf13/cobra v1.1.1
 	github.com/spf13/pflag v1.0.5
 	github.com/spf13/viper v1.7.0
