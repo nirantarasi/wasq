@@ -6,7 +6,7 @@ require (
 	github.com/google/uuid v1.6.0
 	github.com/nirantarasi/wasq v0.25.0
 	github.com/prometheus/client_golang v1.25.0
-	github.com/redis/go-redis/v9 v9.23.0
+	github.com/redis/go-redis/v9 v9.24.1
 )
 
 replace github.com/nirantarasi/wasq => ../
